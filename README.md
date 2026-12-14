@@ -229,6 +229,7 @@ Optional environment variables for troubleshooting are listed below. Restart the
 | `LARP_DLSS_KEEP_SR=0` | Release Super Resolution while Ray Reconstruction is active to conserve VRAM. A transition can take longer. |
 | `LARP_RT_STUB=off` | On GPUs below ray-tracing tier 1.1 (such as the GTX 16 series), VODKA translates the ray-traced programs without inline ray queries, and every ray reports a miss. Set `off` to drop those programs as before, or `on` to force the substitute on any GPU for comparison. |
 | `LARP_RT_STUB_HIT=<hashes>` | With the substitute active, the listed programs (comma-separated hashes as the log names them, or `all`) report a hit at the ray's minimum distance instead of a miss. |
+| `LARP_TITLE_PRIORITY_MIN=off` | Keep the game's idle-priority threads, including its streaming loader, at idle. By default they run at lowest, still under every other thread of the game and of VODKA. |
 
 Scheduling, pipeline retention and long-frame diagnostics incorporate work from [recompdev/Tequila v0.1.0](https://github.com/recompdev/tequila/tree/b1bafc74a939a183e36f98b175cb277c15a50b1f) under the GNU GPL.
 
