@@ -221,6 +221,7 @@ Optional environment variables for troubleshooting are listed below. Restart the
 | `LARP_TEX_SPEED_DEMOTE=off` | Keep full texture detail coming in while driving fast, instead of the game lowering it above its own speed. Costs more texture loading. |
 | `LARP_DSTORAGE_PRIORITY=normal` | Run the storage workers at normal priority instead of the translator threads' priority. |
 | `LARP_BG_ECORES=0` | Disable background efficiency-core placement on hybrid CPUs. |
+| `LARP_RECORD_PRIORITY=on` | Run the game's threads that record its draw lists at the level of its job threads (above normal on 12 or fewer logical processors) instead of the priority it gives them. Can help CPU-bound driving on 6-core CPUs; off by default. `ab` switches at every frame-rate line of the log, for a comparison in one run. |
 | `LARP_IN_WORLD_PIPELINE_WORKERS=2` | Limit pipeline workers after startup to two, capped by the startup worker count. |
 | `LARP_LAZY_PIPELINES=1` | Skip replay of the full pipeline list. Compute, bake, cull and previously used graphics pipelines still load at startup. Leave Lazy Pipeline Compilation off for the smoothest first visit to a scene. |
 | `LARP_PIPELINE_BANNER=startup` | Show compilation progress only during startup. The launcher's hide option still takes precedence. |
